@@ -3,4 +3,4 @@ members = [Njau, Evans, Nkoroi]
 
 
 ***
-_Its lit._
+_'Tis lit._
